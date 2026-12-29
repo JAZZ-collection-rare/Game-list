@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f0f0f"><title>کتابخانه بازی</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="drawer" id="drawer">
+      <div class="brand"><div class="brand-mark">M</div><div><strong>کتابخانه بازی</strong><small>Game Library</small></div></div>
+      <nav class="navigation">
+        <button class="nav-tile active" data-page="lists"><span>▦</span>لیست‌های بازی</button>
+        <button class="nav-tile" data-page="library"><span>🎮</span>کتابخانه کل بازی‌ها</button>
+        <button class="nav-tile" data-page="ai"><span>✧</span>دستیار هوشمند</button>
+        <button class="nav-tile" data-page="settings"><span>⚙</span>تنظیمات</button>
+      </nav>
+      <div class="drawer-footer">Made for Mohon 🧡</div>
+    </aside>
+    <main class="main-area">
+      <header class="appbar"><button class="icon-btn menu-btn" id="menuBtn" aria-label="منو">☰</button><button class="back-btn hidden" id="backBtn">→</button><h1 id="pageTitle">لیست‌های بازی</h1></header>
+      <section id="pageContent" class="page-content"></section>
+    </main>
+  </div>
+  <button class="scrim hidden" id="scrim" aria-label="بستن منو"></button>
+  <button class="fab" id="fab" aria-label="افزودن">＋</button>
+  <div id="modalRoot"></div><div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
